@@ -13,10 +13,11 @@ hide:
     - feedback
 ---
 !!! warning ""
-    
+
     :material-update:{.red} 持续更新中......
 
 ## :simple-airbrake: 元音 12个
+
 元音教材上说是11个（i和y他们算一个），实际上是以下12个。
 
 按照拼音a(啊) o(欧) e(呃) i(衣) u(屋)，把元音分成6组记忆。
@@ -39,6 +40,7 @@ hide:
 >所有的变化音，都是基准音的变音。可以理解为半音，即减弱缩短的基准音。
 
 ## :simple-codio: 辅音 27
+
 所有的辅音读音，后面都加了ở，以便发音。
 
 | 1st            | 2nd         | 3rd        |
@@ -54,9 +56,10 @@ hide:
 | nh    [^33]    | ng/ngh[^34] | g/gh [^35] |
 
 ## :simple-vectorlogozone: 声调
+
 | 示例      | 越南名 | 中文名 |
 |-----------|--------|--------|
-| mạ  [^36] | ngang  | 平声   |
+| ma  [^36] | ngang  | 平声   |
 | má  [^37] | sắc    | 锐声   |
 | mà  [^38] | huyền  | 玄声   |
 | mả  [^39] | hỏi    | 问声   |
@@ -67,11 +70,10 @@ hide:
 
 ![声调声音长度与强度示意，来自WIKI](../assets/img/Vietnamese_tone_northern.svg){ width=520}
 
-
 ## :simple-materialdesignicons: 一些杂记
-- ưa [读音ươ] ua [读音uô] ia[读音iơ] 读音注意，不读a[^1]  不读 /a/ 原声，而弱化为 /ə/[^5]。 如下例句
-  > sữa [^42] 牛奶:material-cow:{.red}   ---> mua [^43] 购买:material-cash-100:{.green}   ---> bia [^44] 啤酒:material-beer:{.orange} 
 
+- ưa [读音ươ] ua [读音uô] ia[读音iơ] 读音注意，不读a[^1]  不读 /a/ 原声，而弱化为 /ə/[^5]。 如下例句
+  > sữa [^42] 牛奶:material-cow:{.red}   ---> mua [^43] 购买:material-cash-100:{.green}   ---> bia [^44] 啤酒:material-beer:{.orange}
 
 - m,p,ong,ông,ung,oc,ôc,uc 结尾的需要闭55
 
@@ -90,11 +92,10 @@ hide:
     | :simple-gitbook: Mách[^57]               | :simple-ccleaner: Sách[^58] |
     | :material-water-outline: Nước[^59]       | :simple-w3schools: Học[^60] |
 
-
 ## :simple-primefaces:发音参考
 
 [^1]: > a <audio controls> <source src="../assets/audio/a.mp3" type="audio/mpeg"> NOP </audio>
-[^2]: > ă <audio controls> <source src="../assets/audio/ă.mp3" type="audio/mpeg"> NOP </audio> 
+[^2]: > ă <audio controls> <source src="../assets/audio/ă.mp3" type="audio/mpeg"> NOP </audio>
 [^3]: > o <audio controls> <source src="../assets/audio/o.mp3" type="audio/mpeg"> NOP </audio>
 [^4]: > ô <audio controls> <source src="../assets/audio/ô.mp3" type="audio/mpeg"> NOP </audio>
 [^5]: > ơ <audio controls> <source src="../assets/audio/ơ.mp3" type="audio/mpeg"> NOP </audio>
@@ -105,7 +106,7 @@ hide:
 [^10]: > ư <audio controls> <source src="../assets/audio/ư.mp3" type="audio/mpeg"> NOP </audio>
 [^11]: > e <audio controls> <source src="../assets/audio/e.mp3" type="audio/mpeg"> NOP </audio>
 [^12]: > ê <audio controls> <source src="../assets/audio/ê.mp3" type="audio/mpeg"> NOP </audio>
-[^13]: 
+[^13]:
     > P：拼音b，不送气 :simple-gitbook:
     <audio controls> <source src="../assets/audio/p.mp3" type="audio/mpeg"> NOP </audio>
 [^14]: > m <audio controls> <source src="../assets/audio/m.mp3" type="audio/mpeg"> NOP </audio>
@@ -155,10 +156,3 @@ hide:
 [^58]: > sạch <audio controls> <source src="../assets/audio/sạch.mp3" type="audio/mpeg"> NOP </audio>
 [^59]: > nước <audio controls> <source src="../assets/audio/nước.mp3" type="audio/mpeg"> NOP </audio>
 [^60]: > học <audio controls> <source src="../assets/audio/học.mp3" type="audio/mpeg"> NOP </audio>
-
-
-
-
-
-
-

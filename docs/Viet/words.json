@@ -1,0 +1,102 @@
+[
+    {
+        "word": "xin chào",
+        "meaning": "你好",
+        "example": "Xin chào, rất vui được gặp bạn."
+    },
+    {
+        "word": "cảm ơn",
+        "meaning": "谢谢",
+        "example": "Cảm ơn bạn rất nhiều."
+    },
+    {
+        "word": "tạm biệt",
+        "meaning": "再见",
+        "example": "Tạm biệt, hẹn gặp lại."
+    },
+    {
+        "word": "có",
+        "meaning": "有 / 是",
+        "example": "Tôi có một quyển sách."
+    },
+    {
+        "word": "không",
+        "meaning": "不 / 没有",
+        "example": "Tôi không biết."
+    },
+    {
+        "word": "tôi",
+        "meaning": "我",
+        "example": "Tôi là người Trung Quốc."
+    },
+    {
+        "word": "bạn",
+        "meaning": "你 / 朋友",
+        "example": "Bạn tên là gì?"
+    },
+    {
+        "word": "nước",
+        "meaning": "水 / 国家",
+        "example": "Tôi muốn uống nước."
+    },
+    {
+        "word": "ăn",
+        "meaning": "吃",
+        "example": "Bạn muốn ăn gì?"
+    },
+    {
+        "word": "uống",
+        "meaning": "喝",
+        "example": "Chúng ta đi uống cà phê nhé."
+    },
+    {
+        "word": "học",
+        "meaning": "学习",
+        "example": "Tôi đang học tiếng Việt."
+    },
+    {
+        "word": "thích",
+        "meaning": "喜欢",
+        "example": "Tôi rất thích đọc sách."
+    },
+    {
+        "word": "đi",
+        "meaning": "去 / 走",
+        "example": "Hôm nay bạn đi đâu?"
+    },
+    {
+        "word": "đến",
+        "meaning": "来 / 到",
+        "example": "Mời bạn đến nhà tôi chơi."
+    },
+    {
+        "word": "nhà",
+        "meaning": "家",
+        "example": "Nhà tôi ở gần đây."
+    },
+    {
+        "word": "người",
+        "meaning": "人",
+        "example": "Anh ấy là người tốt."
+    },
+    {
+        "word": "đẹp",
+        "meaning": "漂亮 / 好",
+        "example": "Cô ấy rất đẹp."
+    },
+    {
+        "word": "một",
+        "meaning": "一",
+        "example": "Cho tôi một cốc bia."
+    },
+    {
+        "word": "hai",
+        "meaning": "二",
+        "example": "Tôi có hai con mèo."
+    },
+    {
+        "word": "tiếng Việt",
+        "meaning": "越南语",
+        "example": "Tiếng Việt rất khó nhưng thú vị."
+    }
+]

@@ -92,6 +92,7 @@ nav = [
     { "Viet" = [
         "Viet/index.md",
         "Viet/basic.md",
+        "Viet/vocabulary.md",
     ] },
     { "About" = [
         "About/index.md",

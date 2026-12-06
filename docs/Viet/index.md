@@ -14,7 +14,7 @@ hide:
 <!-- termynal: {title: Music Loading...} -->
 <div class="grid cards" markdown>
 
--   :simple-walkman:{ .orange .middle } __入门__
+- :simple-walkman:{ .orange .middle } __入门__
 
     ---
 
@@ -23,15 +23,17 @@ hide:
 
     [:octicons-arrow-right-24:发音](basic.md)
 
--   :fontawesome-brands-markdown:{ .lg .middle } __第二篇__
+- :fontawesome-brands-markdown:{ .lg .middle } __词汇__
 
     ---
 
-    还没想好，正在进行中
+    一些高频词汇的整理，
+    还没有找到好的词源，
+    更新词源后可能会更好，因为词汇量少得可怕，哪里有比较系统的单词表呢？
 
-    [:octicons-arrow-right-24: Reference](#)
+    [:octicons-arrow-right-24: 高频词汇](vocabulary.md)
 
--   :material-format-font:{ .lg .middle } __第三篇__
+- :material-format-font:{ .lg .middle } __第三篇__
 
     ---
 
@@ -39,7 +41,7 @@ hide:
 
     [:octicons-arrow-right-24: Customization](#)
 
--   :material-scale-balance:{ .lg .middle } __放弃__
+- :material-scale-balance:{ .lg .middle } __放弃__
 
     ---
 
