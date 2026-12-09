@@ -34,7 +34,7 @@ hide:
       width: 100%; background: var(--md-default-bg-color, #fff);
       border-radius: 12px; border: 1px solid var(--md-default-fg-color--lightest, #e0e0e0);
       box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-      padding: 32px 20px; text-align: center; min-height: 160px;
+      padding: 24px 20px; text-align: center; min-height: 160px;
       display: flex; flex-direction: column; justify-content: center; position: relative;
       transition: background-color 0.3s, border-color 0.3s;
     }
@@ -56,28 +56,37 @@ hide:
     }
     .speak-btn:hover { background: var(--md-default-fg-color--light, #e0e0e0); }
     .speak-btn:active { transform: scale(0.9); }
+    .speak-btn.small { width: 26px; height: 26px; font-size: 14px; }
 
     .meaning {
-      font-size: 18px; color: var(--md-default-fg-color--light, #4a5568);
-      margin-top: 12px; line-height: 1.5; width: 100%;
+      font-size: 20px; color: var(--md-default-fg-color, #4a5568);
+      margin-top: 8px; line-height: 1.5; width: 100%; font-weight: 500;
     }
 
-    /* 新增：例句区域样式 */
-    .example-container {
+    .examples-container {
       margin-top: 20px; padding-top: 16px;
       border-top: 1px dashed var(--md-default-fg-color--lightest, #e0e0e0);
-      width: 100%; display: flex; flex-direction: column; align-items: center; gap: 8px;
+      width: 100%; display: flex; flex-direction: column; gap: 12px; text-align: left;
     }
-    .example-label { font-size: 12px; color: #a0aec0; text-transform: uppercase; letter-spacing: 1px; }
-    .example-text {
-      font-size: 16px; color: var(--md-default-fg-color, #2d3748); font-style: italic;
-      display: flex; align-items: center; gap: 8px; justify-content: center; flex-wrap: wrap;
+    .example-item {
+      display: flex; flex-direction: column; gap: 4px;
+      background: var(--md-default-bg-color, #fafafa);
+      padding: 10px 12px; border-radius: 8px;
+      border: 1px solid var(--md-default-fg-color--lightest, #eee);
     }
-    .speak-btn.small { width: 28px; height: 28px; font-size: 14px; }
-
+    .example-vi {
+      font-size: 15px; color: var(--md-default-fg-color, #2d3748); font-style: italic;
+      display: flex; align-items: flex-start; gap: 8px; justify-content: space-between;
+    }
+    .example-vi span { flex: 1; }
+    .example-zh {
+      font-size: 13px; color: var(--md-default-fg-color--light, #718096);
+      padding-left: 2px;
+    }
+    
     .done { font-size: 20px; color: #38a169; font-weight: 600; padding: 20px 0; }
     [data-md-color-scheme="slate"] .done { color: #68d391; }
-
+    
     .btns { width: 100%; margin-top: 20px; display: flex; gap: 12px; }
     .btns button {
       flex: 1; padding: 14px 0; border: none; border-radius: 8px;
@@ -93,36 +102,30 @@ hide:
 
     .footer { width: 100%; margin-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--md-default-fg-color--light, #718096); gap: 8px; }
     .status { flex: 1; text-align: center; }
-    .action-btn {
-      background: transparent; border: 1px solid var(--md-default-fg-color--lightest, #e0e0e0);
-      color: var(--md-default-fg-color--light, #718096); font-size: 12px;
-      padding: 4px 10px; border-radius: 4px; cursor: pointer;
+    .action-btn { 
+      background: transparent; border: 1px solid var(--md-default-fg-color--lightest, #e0e0e0); 
+      color: var(--md-default-fg-color--light, #718096); font-size: 12px; 
+      padding: 4px 10px; border-radius: 4px; cursor: pointer; 
       flex: none; font-weight: normal; transition: all 0.2s;
     }
     .action-btn:hover { background: var(--md-default-fg-color--lightest, #e2e8f0); color: var(--md-default-fg-color, #1a202c); }
-
+    
     [data-md-color-scheme="slate"] .card { background: var(--md-default-bg-color, #1e1e1e); border-color: var(--md-default-fg-color--lightest, #333); }
     [data-md-color-scheme="slate"] .speak-btn { background: #333; }
     [data-md-color-scheme="slate"] .speak-btn:hover { background: #444; }
     [data-md-color-scheme="slate"] .btns button { background: #333; color: #eee; }
     [data-md-color-scheme="slate"] .action-btn { border-color: #444; color: #aaa; }
     [data-md-color-scheme="slate"] .action-btn:hover { background: #333; color: #fff; }
-    [data-md-color-scheme="slate"] .example-container { border-color: #333; }
+    [data-md-color-scheme="slate"] .examples-container { border-color: #333; }
+    [data-md-color-scheme="slate"] .example-item { background: #2a2a2a; border-color: #444; }
   `;
   shadow.appendChild(style);
 
-  // 2. 构建 UI 结构
   const container = document.createElement('div');
   container.className = 'app-container';
   container.innerHTML = `
-    <div class="card">
-      <div id="cardContent">
-        <!-- 内容由 JS 动态渲染 -->
-      </div>
-    </div>
-    <div class="btns" id="buttons">
-      <button class="btn-flip" id="flipBtn">👁 查看释义</button>
-    </div>
+    <div class="card"><div id="cardContent"></div></div>
+    <div class="btns" id="buttons"><button class="btn-flip" id="flipBtn">👁 查看释义</button></div>
     <div class="btns" id="answerBtns" style="display:none">
       <button class="btn-wrong">😵 不认识</button>
       <button class="btn-right">😎 认识</button>
@@ -135,7 +138,6 @@ hide:
   `;
   shadow.appendChild(container);
 
-  // 获取元素
   const $cardContent = shadow.getElementById('cardContent');
   const $flipBtn = shadow.getElementById('flipBtn');
   const $answerBtns = shadow.getElementById('answerBtns');
@@ -167,25 +169,26 @@ hide:
     w.next_review = addDays(INTERVALS[w.level]);
   }
 
+  // 改为 fetch 异步请求，强制不走缓存
   async function fetchVocabFromJSON() {
     const response = await fetch('../words.json?t=' + new Date().getTime(), { cache: 'no-store' });
     if (!response.ok) throw new Error("网络请求失败");
     const jsonData = await response.json();
-
+    
     return jsonData.map(w => ({
-      ...w,
-      level: 0,
-      next_review: todayStr(),
-      wrong_count: 0
+      ...w, 
+      level: 0, 
+      next_review: todayStr(), 
+      wrong_count: 0 
     }));
   }
 
   async function loadWords() {
     const raw = localStorage.getItem(STORAGE_KEY);
-    // 注意：如果你之前存过旧格式的数据（没有 example），这里可能需要加一个版本号校验。
-    // 简单起见，如果你发现旧数据卡住，点页面底部的"更新词库"即可强制覆盖。
-    if (raw) return JSON.parse(raw);
+    // 优先读取本地进度
+    if (raw) return JSON.parse(raw); 
 
+    // 本地无进度则去拉取 JSON
     try {
       const initializedWords = await fetchVocabFromJSON();
       saveWords(initializedWords);
@@ -193,8 +196,7 @@ hide:
     } catch (error) {
       console.error("读取词库失败:", error);
       return [
-        { word: "lỗi tải file", meaning: "文件加载失败", example: "", level: 0, next_review: todayStr(), wrong_count: 0 },
-        { word: "xin chào", meaning: "你好", example: "xin chào bạn", level: 0, next_review: todayStr(), wrong_count: 0 }
+        { word: "lỗi", meaning: "读取文件出错", example: "Vui lòng kiểm tra file words.json.", example_zh: "请检查 words.json 是否存在。", level: 0, next_review: todayStr(), wrong_count: 0 }
       ];
     }
   }
@@ -213,7 +215,6 @@ hide:
     window.speechSynthesis.speak(utterance);
   }
 
-  // 辅助函数：动态绑定发音按钮
   function bindSpeakBtn(elementId, textToSpeak) {
     const btn = shadow.getElementById(elementId);
     if (btn) {
@@ -239,13 +240,6 @@ hide:
       return;
     }
 
-    // 正面：只显示单词和发音
-    $cardContent.innerHTML = `
-      <div class="word-container">
-        <div class="word">${current ? '加载中' : queue[0].word}</div>
-      </div>
-    `;
-    // 提取当前单词
     current = queue.shift();
     flipped = false;
 
@@ -265,36 +259,75 @@ hide:
 
   $flipBtn.addEventListener('click', () => {
     if (flipped || !current) return;
+    
+    let examplesHTML = '';
+    let exampleCount = 0;
 
-    // 反面的 UI 渲染：单词 + 释义 + (可选)例句
-    let exampleHTML = '';
-    if (current.example) {
-      exampleHTML = `
-        <div class="example-container">
-          <div class="example-label">例句</div>
-          <div class="example-text">
-            "${current.example}"
-            <button class="speak-btn small" id="btn-speak-example" title="朗读例句">🔊</button>
+    // 1. 提取多例句 (example1, example2...)
+    let i = 1;
+    while (current[`example${i}`]) {
+      exampleCount++;
+      const viText = current[`example${i}`];
+      const zhText = current[`example${i}_zh`] || '';
+      const btnId = `btn-speak-ex-${exampleCount}`;
+      
+      examplesHTML += `
+        <div class="example-item">
+          <div class="example-vi">
+            <span>${viText}</span>
+            <button class="speak-btn small" id="${btnId}" title="朗读例句">🔊</button>
           </div>
+          ${zhText ? `<div class="example-zh">${zhText}</div>` : ''}
+        </div>
+      `;
+      i++;
+    }
+
+    // 2. 提取单例句 (example) - 前提是前面没有提取到多例句
+    if (exampleCount === 0 && current['example']) {
+      exampleCount++;
+      const viText = current['example'];
+      const zhText = current['example_zh'] || '';
+      const btnId = `btn-speak-ex-${exampleCount}`;
+      
+      examplesHTML += `
+        <div class="example-item">
+          <div class="example-vi">
+            <span>${viText}</span>
+            <button class="speak-btn small" id="${btnId}" title="朗读例句">🔊</button>
+          </div>
+          ${zhText ? `<div class="example-zh">${zhText}</div>` : ''}
         </div>
       `;
     }
 
+    const showExamples = examplesHTML ? `<div class="examples-container">${examplesHTML}</div>` : '';
+
     $cardContent.innerHTML = `
       <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
-        <div style="display: flex; align-items: center; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 4px;">
           <div class="word">${current.word}</div>
           <button class="speak-btn" id="btn-speak-word" title="朗读发音">🔊</button>
         </div>
         <div class="meaning">${current.meaning}</div>
-        ${exampleHTML}
+        ${showExamples}
       </div>
     `;
 
-    // 绑定反面时的发音事件
     bindSpeakBtn('btn-speak-word', current.word);
-    if (current.example) {
-      bindSpeakBtn('btn-speak-example', current.example);
+    
+    // 绑定例句发音
+    for (let j = 1; j <= exampleCount; j++) {
+      let viTextToSpeak = "";
+      if (current[`example${j}`]) {
+        viTextToSpeak = current[`example${j}`];
+      } else if (current['example'] && j === 1) {
+        viTextToSpeak = current['example'];
+      }
+      
+      if (viTextToSpeak) {
+        bindSpeakBtn(`btn-speak-ex-${j}`, viTextToSpeak);
+      }
     }
 
     flipped = true;
@@ -325,12 +358,13 @@ hide:
     }
   });
 
+  // 强制更新词库按钮
   $updateBtn.addEventListener('click', async () => {
     if (confirm("更新词库将丢失所有现有的学习进度！\n确认要从文件重新加载吗？")) {
       $cardContent.innerHTML = '<div class="word">正在拉取新词库...</div>';
       $flipBtn.style.display = "none";
       $answerBtns.style.display = "none";
-
+      
       try {
         const newWords = await fetchVocabFromJSON();
         saveWords(newWords);
@@ -339,7 +373,7 @@ hide:
         nextCard();
         alert(`更新成功！共加载了 ${words.length} 个单词。`);
       } catch (error) {
-        alert("更新失败，请检查网络或 words.json 文件是否存在。");
+        alert("更新失败，请检查网络或 words.json 文件是否存在。\n" + error.message);
         queue = getDueWords(words);
         nextCard();
       }
@@ -350,10 +384,11 @@ hide:
   (async function initApp() {
     $cardContent.innerHTML = '<div class="word">正在加载词库...</div>';
     $flipBtn.style.display = "none";
-
+    
+    // 异步等待读取完成
     words = await loadWords();
     queue = getDueWords(words);
-
+    
     $flipBtn.style.display = "";
     nextCard();
   })();
