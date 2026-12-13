@@ -4,6 +4,9 @@ icon: material/microsoft-visual-studio-code
 tags:
     - python
     - vscode
+date:
+  created: 2021-12-13
+  updated: 2026-12-13
 ---
 需要以下两个操作，就能在vscode上写rhinopython：
 

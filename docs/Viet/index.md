@@ -1,6 +1,6 @@
 ---
 title: 越南语从入门到放弃 
-icon: material/information-outline
+icon: fontawesome/solid/user-secret
 tags:
     - viet
     - language
@@ -23,7 +23,7 @@ hide:
 
     [:octicons-arrow-right-24:发音](basic.md)
 
-- :fontawesome-brands-markdown:{ .lg .middle } __词汇__
+- :simple-bookstack:{ .lg .middle .red} __词汇__
 
     ---
 

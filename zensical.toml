@@ -76,24 +76,27 @@ nav = [
         "Python/栈的应用-python前缀表达式-中缀表达式-后缀表达式.md",
         "Python/自动更新-Gitee-Pages.md",
     ] },
-
-    { "Blog" = [
-        "blog/index.md",
-        { "Posts" = [
-            "blog/posts/Grasshopper从0开始.md",
-            "blog/posts/git初使用.md",
-            "blog/posts/Windows-10-使用VIM写python的基本设置.md",
-            "blog/posts/VSCode-Rhino-联动写python程序的软件配置.md",
-            "blog/posts/math.md",
-            "blog/posts/zensical-customize.md",
-            "blog/posts/Fushion-shortcut.md",
-        ] },
-    ] },
     { "Viet" = [
         "Viet/index.md",
         "Viet/basic.md",
         "Viet/vocabulary.md",
     ] },
+    { "Blog" = [
+        "blog/index.md",
+    ] },
+    # { "Blog" = [
+    #     "blog/index.md",
+    #     { "Posts" = [
+    #         "blog/posts/Grasshopper从0开始.md",
+    #         "blog/posts/git初使用.md",
+    #         "blog/posts/Windows-10-使用VIM写python的基本设置.md",
+    #         "blog/posts/VSCode-Rhino-联动写python程序的软件配置.md",
+    #         "blog/posts/math.md",
+    #         "blog/posts/zensical-customize.md",
+    #         "blog/posts/Fushion-shortcut.md",
+    #     ] },
+    # ] },
+
     { "About" = [
         "About/index.md",
         "About/mkdocs_syntax.md",
@@ -401,7 +404,7 @@ Python = "py"
 Life = "life"
 
 # Plugins
-# [project.plugins.blog]
+[project.plugins.blog]
 # post_date_format = "full"
 # draft = true
 # post_readtime = true
@@ -409,6 +412,9 @@ Life = "life"
 
 [project.plugins.tags]
 
+# add 2026.12.12
+[project.plugins.mkdocs-audio]
+css_style = { width = "50%", border-radius = "8px" }
 # add 2026.01.09 21:08
 [project.markdown_extensions.stepslist]
 

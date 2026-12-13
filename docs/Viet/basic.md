@@ -1,4 +1,4 @@
----
+﻿---
 title: 发音
 description: 学习越南语的发音规则，包括元音、辅音、声调
 icon: simple/v
@@ -26,7 +26,7 @@ hide:
 
     鼠标悬浮在脚注上，点:fontawesome-solid-play:{.red}播放按钮就可以听到。
 
-    <audio controls> <source src="../assets/audio/nhau.mp3" type="audio/mpeg"> NOP </audio>
+    ![type:audio](../assets/audio/nhau.mp3)
 
 | 汉语拼音             | 基准音      | 变化音      | 备注                    |
 |----------------------|-------------|-------------|-------------------------|
@@ -94,65 +94,65 @@ hide:
 
 ## :simple-primefaces:发音参考
 
-[^1]: > a <audio controls> <source src="../assets/audio/a.mp3" type="audio/mpeg"> NOP </audio>
-[^2]: > ă <audio controls> <source src="../assets/audio/ă.mp3" type="audio/mpeg"> NOP </audio>
-[^3]: > o <audio controls> <source src="../assets/audio/o.mp3" type="audio/mpeg"> NOP </audio>
-[^4]: > ô <audio controls> <source src="../assets/audio/ô.mp3" type="audio/mpeg"> NOP </audio>
-[^5]: > ơ <audio controls> <source src="../assets/audio/ơ.mp3" type="audio/mpeg"> NOP </audio>
-[^6]: > â <audio controls> <source src="../assets/audio/â.mp3" type="audio/mpeg"> NOP </audio>
-[^7]: > i <audio controls> <source src="../assets/audio/i.mp3" type="audio/mpeg"> NOP </audio>
-[^8]: > y <audio controls> <source src="../assets/audio/y.mp3" type="audio/mpeg"> NOP </audio>
-[^9]: > u <audio controls> <source src="../assets/audio/u.mp3" type="audio/mpeg"> NOP </audio>
-[^10]: > ư <audio controls> <source src="../assets/audio/ư.mp3" type="audio/mpeg"> NOP </audio>
-[^11]: > e <audio controls> <source src="../assets/audio/e.mp3" type="audio/mpeg"> NOP </audio>
-[^12]: > ê <audio controls> <source src="../assets/audio/ê.mp3" type="audio/mpeg"> NOP </audio>
+[^1]: > a ![type:audio](../assets/audio/a.mp3)
+[^2]: > ă ![type:audio](../assets/audio/ă.mp3)
+[^3]: > o ![type:audio](../assets/audio/o.mp3)
+[^4]: > ô ![type:audio](../assets/audio/ô.mp3)
+[^5]: > ơ ![type:audio](../assets/audio/ơ.mp3)
+[^6]: > â ![type:audio](../assets/audio/â.mp3)
+[^7]: > i ![type:audio](../assets/audio/i.mp3)
+[^8]: > y ![type:audio](../assets/audio/y.mp3)
+[^9]: > u ![type:audio](../assets/audio/u.mp3)
+[^10]: > ư ![type:audio](../assets/audio/ư.mp3)
+[^11]: > e ![type:audio](../assets/audio/e.mp3)
+[^12]: > ê ![type:audio](../assets/audio/ê.mp3)
 [^13]:
     > P：拼音b，不送气 :simple-gitbook:
-    <audio controls> <source src="../assets/audio/p.mp3" type="audio/mpeg"> NOP </audio>
-[^14]: > m <audio controls> <source src="../assets/audio/m.mp3" type="audio/mpeg"> NOP </audio>
-[^15]: > ph <audio controls> <source src="../assets/audio/ph.mp3" type="audio/mpeg"> NOP </audio>
-[^16]: > v <audio controls> <source src="../assets/audio/v.mp3" type="audio/mpeg"> NOP </audio>
-[^17]: > t <audio controls> <source src="../assets/audio/t.mp3" type="audio/mpeg"> NOP </audio>
-[^18]: > th <audio controls> <source src="../assets/audio/th.mp3" type="audio/mpeg"> NOP </audio>
-[^19]: > c/k/q <audio controls> <source src="../assets/audio/c-k-q.mp3" type="audio/mpeg"> NOP </audio>
-[^20]: > kh <audio controls> <source src="../assets/audio/kh.mp3" type="audio/mpeg"> NOP </audio>
-[^21]: > h <audio controls> <source src="../assets/audio/h.mp3" type="audio/mpeg"> NOP </audio>
-[^22]: > n <audio controls> <source src="../assets/audio/n.mp3" type="audio/mpeg"> NOP </audio>
-[^23]: > l <audio controls> <source src="../assets/audio/l.mp3" type="audio/mpeg"> NOP </audio>
-[^24]: > tr <audio controls> <source src="../assets/audio/tr.mp3" type="audio/mpeg"> NOP </audio>
-[^25]: > ch <audio controls> <source src="../assets/audio/ch.mp3" type="audio/mpeg"> NOP </audio>
-[^26]: > s <audio controls> <source src="../assets/audio/s.mp3" type="audio/mpeg"> NOP </audio>
-[^27]: > x <audio controls> <source src="../assets/audio/x.mp3" type="audio/mpeg"> NOP </audio>
-[^28]: > r <audio controls> <source src="../assets/audio/r.mp3" type="audio/mpeg"> NOP </audio>
-[^29]: > d <audio controls> <source src="../assets/audio/d.mp3" type="audio/mpeg"> NOP </audio>
-[^30]: > gi <audio controls> <source src="../assets/audio/gi.mp3" type="audio/mpeg"> NOP </audio>
-[^31]: > b <audio controls> <source src="../assets/audio/b.mp3" type="audio/mpeg"> NOP </audio>
-[^32]: > đ <audio controls> <source src="../assets/audio/đ.mp3" type="audio/mpeg"> NOP </audio>
-[^33]: > nh <audio controls> <source src="../assets/audio/nh.mp3" type="audio/mpeg"> NOP </audio>
-[^34]: > ng/ngh <audio controls> <source src="../assets/audio/ng.mp3" type="audio/mpeg"> NOP </audio>
-[^35]: > g/gh <audio controls> <source src="../assets/audio/g.mp3" type="audio/mpeg"> NOP </audio>
-[^36]: > ma <audio controls> <source src="../assets/audio/ma.mp3" type="audio/mpeg"> NOP </audio>
-[^37]: > má <audio controls> <source src="../assets/audio/má.mp3" type="audio/mpeg"> NOP </audio>
-[^38]: > mà <audio controls> <source src="../assets/audio/mà.mp3" type="audio/mpeg"> NOP </audio>
-[^39]: > mả <audio controls> <source src="../assets/audio/mả.mp3" type="audio/mpeg"> NOP </audio>
-[^40]: > mã <audio controls> <source src="../assets/audio/mã.mp3" type="audio/mpeg"> NOP </audio>
-[^41]: > mạ <audio controls> <source src="../assets/audio/mạ.mp3" type="audio/mpeg"> NOP </audio>
-[^42]: > sữa <audio controls> <source src="../assets/audio/sữa.mp3" type="audio/mpeg"> NOP </audio>
-[^43]: > mua <audio controls> <source src="../assets/audio/mua.mp3" type="audio/mpeg"> NOP </audio>
-[^44]: > bia <audio controls> <source src="../assets/audio/bia.mp3" type="audio/mpeg"> NOP </audio>
-[^45]: > cơm <audio controls> <source src="../assets/audio/cơm.mp3" type="audio/mpeg"> NOP </audio>
-[^46]: > bắp <audio controls> <source src="../assets/audio/bắp.mp3" type="audio/mpeg"> NOP </audio>
-[^47]: > ong <audio controls> <source src="../assets/audio/ong.mp3" type="audio/mpeg"> NOP </audio>
-[^48]: > bông <audio controls> <source src="../assets/audio/bông.mp3" type="audio/mpeg"> NOP </audio>
-[^49]: > súng <audio controls> <source src="../assets/audio/súng.mp3" type="audio/mpeg"> NOP </audio>
-[^50]: > cóc <audio controls> <source src="../assets/audio/cóc.mp3" type="audio/mpeg"> NOP </audio>
-[^51]: > mộc <audio controls> <source src="../assets/audio/mộc.mp3" type="audio/mpeg"> NOP </audio>
-[^52]: > cúc <audio controls> <source src="../assets/audio/cúc.mp3" type="audio/mpeg"> NOP </audio>
-[^53]: bếp <audio controls> <source src="../assets/audio/bếp.mp3" type="audio/mpeg"> NOP </audio>
-[^54]: > đẹp <audio controls> <source src="../assets/audio/đẹp.mp3" type="audio/mpeg"> NOP </audio>
-[^55]: > mát <audio controls> <source src="../assets/audio/mát.mp3" type="audio/mpeg"> NOP </audio>
-[^56]: > mặt <audio controls> <source src="../assets/audio/mặt.mp3" type="audio/mpeg"> NOP </audio>
-[^57]: > sách <audio controls> <source src="../assets/audio/sách.mp3" type="audio/mpeg"> NOP </audio>
-[^58]: > sạch <audio controls> <source src="../assets/audio/sạch.mp3" type="audio/mpeg"> NOP </audio>
-[^59]: > nước <audio controls> <source src="../assets/audio/nước.mp3" type="audio/mpeg"> NOP </audio>
-[^60]: > học <audio controls> <source src="../assets/audio/học.mp3" type="audio/mpeg"> NOP </audio>
+    ![type:audio](../assets/audio/p.mp3)
+[^14]: > m ![type:audio](../assets/audio/m.mp3)
+[^15]: > ph ![type:audio](../assets/audio/ph.mp3)
+[^16]: > v ![type:audio](../assets/audio/v.mp3)
+[^17]: > t ![type:audio](../assets/audio/t.mp3)
+[^18]: > th ![type:audio](../assets/audio/th.mp3)
+[^19]: > c/k/q ![type:audio](../assets/audio/c-k-q.mp3)
+[^20]: > kh ![type:audio](../assets/audio/kh.mp3)
+[^21]: > h ![type:audio](../assets/audio/h.mp3)
+[^22]: > n ![type:audio](../assets/audio/n.mp3)
+[^23]: > l ![type:audio](../assets/audio/l.mp3)
+[^24]: > tr ![type:audio](../assets/audio/tr.mp3)
+[^25]: > ch ![type:audio](../assets/audio/ch.mp3)
+[^26]: > s ![type:audio](../assets/audio/s.mp3)
+[^27]: > x ![type:audio](../assets/audio/x.mp3)
+[^28]: > r ![type:audio](../assets/audio/r.mp3)
+[^29]: > d ![type:audio](../assets/audio/d.mp3)
+[^30]: > gi ![type:audio](../assets/audio/gi.mp3)
+[^31]: > b ![type:audio](../assets/audio/b.mp3)
+[^32]: > đ ![type:audio](../assets/audio/đ.mp3)
+[^33]: > nh ![type:audio](../assets/audio/nh.mp3)
+[^34]: > ng/ngh ![type:audio](../assets/audio/ng.mp3)
+[^35]: > g/gh ![type:audio](../assets/audio/g.mp3)
+[^36]: > ma ![type:audio](../assets/audio/ma.mp3)
+[^37]: > má ![type:audio](../assets/audio/má.mp3)
+[^38]: > mà ![type:audio](../assets/audio/mà.mp3)
+[^39]: > mả ![type:audio](../assets/audio/mả.mp3)
+[^40]: > mã ![type:audio](../assets/audio/mã.mp3)
+[^41]: > mạ ![type:audio](../assets/audio/mạ.mp3)
+[^42]: > sữa ![type:audio](../assets/audio/sữa.mp3)
+[^43]: > mua ![type:audio](../assets/audio/mua.mp3)
+[^44]: > bia ![type:audio](../assets/audio/bia.mp3)
+[^45]: > cơm ![type:audio](../assets/audio/cơm.mp3)
+[^46]: > bắp ![type:audio](../assets/audio/bắp.mp3)
+[^47]: > ong ![type:audio](../assets/audio/ong.mp3)
+[^48]: > bông ![type:audio](../assets/audio/bông.mp3)
+[^49]: > súng ![type:audio](../assets/audio/súng.mp3)
+[^50]: > cóc ![type:audio](../assets/audio/cóc.mp3)
+[^51]: > mộc ![type:audio](../assets/audio/mộc.mp3)
+[^52]: > cúc ![type:audio](../assets/audio/cúc.mp3)
+[^53]: bếp ![type:audio](../assets/audio/bếp.mp3)
+[^54]: > đẹp ![type:audio](../assets/audio/đẹp.mp3)
+[^55]: > mát ![type:audio](../assets/audio/mát.mp3)
+[^56]: > mặt ![type:audio](../assets/audio/mặt.mp3)
+[^57]: > sách ![type:audio](../assets/audio/sách.mp3)
+[^58]: > sạch ![type:audio](../assets/audio/sạch.mp3)
+[^59]: > nước ![type:audio](../assets/audio/nước.mp3)
+[^60]: > học ![type:audio](../assets/audio/học.mp3)

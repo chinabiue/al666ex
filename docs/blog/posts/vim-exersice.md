@@ -1,3 +1,14 @@
+---
+title: vim 练习
+icon: simple/vim
+tags:
+  - vim
+date:
+  created: 2021-12-13
+  updated: 2026-12-13
+---
+
+
 
 # 速查表
 

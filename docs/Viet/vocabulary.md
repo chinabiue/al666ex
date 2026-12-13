@@ -1,7 +1,7 @@
 ---
 title: 高频词汇
 description: 单词
-icon: simple/v
+icon: simple/bookstack
 tags:
     - Vietnamese
     - vocabulary

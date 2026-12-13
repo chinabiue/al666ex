@@ -26,8 +26,8 @@ tags:
 
         1. Yes, Chinese Yuan
 
-[:material-music:{.red} In case you're curious(tm)](https://www.bilibili.com/video/BV1ot4y1a7VR/?share_source=copy_web&vd_source=c20252858426a772b29274bb15c52367){ .md-button } <br>
-
+<!-- [:material-music:{.red} In case you're curious(tm)](https://www.bilibili.com/video/BV1ot4y1a7VR/?share_source=copy_web&vd_source=c20252858426a772b29274bb15c52367){ .md-button } <br> -->
+![type:audio](../assets/audio/mom.mp3) <br>
 [:material-home: Go home if you're tired (r)](https://al666ex.pages.dev){ .md-button .md-button--primary } <br><br>
 
 四月一个晴朗的早晨，我在原宿后街同一个百分之百的女孩擦肩而过。

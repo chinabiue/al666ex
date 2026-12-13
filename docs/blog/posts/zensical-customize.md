@@ -3,6 +3,9 @@ icon: material/format-paint
 tags:
     - zensical
     - customize
+date:
+  created: 2021-12-13
+  updated: 2026-12-13
 ---
 
 # Zensical自定义
