@@ -4,7 +4,7 @@ icon: simple/vim
 tags:
   - vim
 date:
-  created: 2021-12-13
+  created: 2022-12-13
   updated: 2026-12-13
 slug: vim-exercise
 ---

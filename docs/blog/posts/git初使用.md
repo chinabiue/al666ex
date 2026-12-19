@@ -5,7 +5,7 @@ tags:
   - git
   - win
 date:
-  created: 2021-12-13
+  created: 2021-10-13
   updated: 2026-12-13
 slug: git-for-windows-initial-use
 ---

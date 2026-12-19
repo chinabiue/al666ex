@@ -5,7 +5,7 @@ tags:
     - math
     - vscode
 date:
-  created: 2021-12-13
+  created: 2022-03-13
   updated: 2026-12-13
 slug: math-formula-support-in-vscode
 ---

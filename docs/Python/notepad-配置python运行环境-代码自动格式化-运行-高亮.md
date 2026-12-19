@@ -1,5 +1,5 @@
 ---
-title: notepad++配置python运行环境
+title: NP++配置python运行环境
 description: 配置notepad++运行python程序
 icon: simple/notepadplusplus
 tags:

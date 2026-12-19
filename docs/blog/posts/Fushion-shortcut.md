@@ -1,5 +1,8 @@
 ---
+description: 设置Fusion快捷键
 icon: simple/framer
+authors:
+    - Alex
 comments: true
 tags:
     - Fusion
@@ -66,7 +69,8 @@ slug: fusion-shortcut
     - **移动**默认快捷键是++m++，左手使用也不方便。所以设置为++v++，很方便
     - ++s++ 系统不允许更改，为命令搜索专用
 
-<!-- more -->
+    <!-- more -->
+
     __需要特殊指出的几个设置__：
 
     - ++y++ 结束草图，使用方法2设置，命令为 `SketchStop`{.red}, 直接完成草图

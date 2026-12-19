@@ -1,5 +1,6 @@
 ---
-title: 批量转换svg->png(cairosvg)
+title: Cairosvg批量转换svg
+description: 批量转换svg图片为png图片
 icon: simple/svg
 tags:
     - Python

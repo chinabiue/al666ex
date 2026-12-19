@@ -5,7 +5,7 @@ tags:
   - Rhino
   - newbee
 date:
-  created: 2021-12-13
+  created: 2021-11-13
   updated: 2026-12-13
 slug: grasshopper-from-0
 ---

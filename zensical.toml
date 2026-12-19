@@ -66,7 +66,6 @@ nav = [
     { "Python" = [
         "Python/index.md",
         "Python/calculus-with-python.md",
-        "Python/anaconda简单配置使用.md",
         "Python/notepad-配置python运行环境-代码自动格式化-运行-高亮.md",
         "Python/python批量转换svg图片为png_cairosvg安装配置.md",
         "Python/Python-f-string-snippets-实用用小片段.md",
@@ -75,6 +74,7 @@ nav = [
         "Python/使用pathlib替换os-os-path-glob.md",
         "Python/栈的应用-python前缀表达式-中缀表达式-后缀表达式.md",
         "Python/自动更新-Gitee-Pages.md",
+        "Python/anaconda简单配置使用.md",
     ] },
     { "Viet" = [
         "Viet/index.md",

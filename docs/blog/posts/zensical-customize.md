@@ -1,10 +1,12 @@
 ---
 icon: material/format-paint
+authors: 
+    - Alex
 tags:
     - zensical
     - customize
 date:
-  created: 2021-12-13
+  created: 2026-02-13
   updated: 2026-12-13
 slug: zensical-customize
 ---
