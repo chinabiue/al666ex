@@ -1,9 +1,11 @@
 ---
 title: notepad++配置python运行环境
+description: 配置notepad++运行python程序
 icon: simple/notepadplusplus
 tags:
     - Python
     - notepad++
+date: 2023-08-01
 ---
 如果只是练习python，或者快速运行小程序片断，各种IDE就显得大材小用。配置一个notepadd++可以完成快速的任务。只需要配置3个方面的功能：
 

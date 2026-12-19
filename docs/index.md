@@ -18,13 +18,13 @@ hide:
 
 <div class="grid cards wide" markdown>
 
--   :material-format-paint:{ .lg .middle .yellow } __Craft This Site With Material for MKDocs__
+-   :material-format-paint:{ .lg .middle .yellow } __Craft This Site With Zensical__
   
     ---
 
     Using documents and  templates I built this site.
 
-    [:octicons-arrow-right-24: GO GO](#)
+    [:octicons-arrow-right-24: GO GO](blog/posts/zensical-customize.md)
 
 -   :simple-python:{.lg .middle .green} __Playing With Python__
 

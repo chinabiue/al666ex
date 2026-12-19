@@ -1,5 +1,6 @@
 ---
 title: 自动更新 Gitee Pages
+description: 自动更新gitee pages网站
 icon: simple/gitee
 tags:
     - Python
