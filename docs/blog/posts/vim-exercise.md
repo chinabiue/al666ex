@@ -6,6 +6,7 @@ tags:
 date:
   created: 2021-12-13
   updated: 2026-12-13
+slug: vim-exercise
 ---
 
 
@@ -107,7 +108,7 @@ word by word. WORD_ (BY_2) WORD>
 def max():
     return max
 ```
-
+<!-- more -->
 ## 语义移动
 | 按键                 | 作用                         |
 |----------------------|------------------------------|

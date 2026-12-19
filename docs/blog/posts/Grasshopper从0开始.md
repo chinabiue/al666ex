@@ -7,6 +7,7 @@ tags:
 date:
   created: 2021-12-13
   updated: 2026-12-13
+slug: grasshopper-from-0
 ---
 
 - Grasshopper命令巨多，安装几个插件以后让你真正领会一下什么叫眼花缭乱。

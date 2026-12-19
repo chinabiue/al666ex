@@ -6,6 +6,7 @@ tags:
 date:
   created: 2021-12-13
   updated: 2026-12-13
+slug: zensical-customize
 ---
 
 # Zensical自定义

@@ -17,7 +17,7 @@ site_name = "Alex The Creator"
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "A new project generated from the default template project."
+site_description = "A place about hobbies that Alex is doing. Like Rhino, Grasshopper, Python, etc. Useless but fun."
 
 # The site_author attribute. This is used in the HTML head element.
 #
@@ -50,16 +50,16 @@ nav = [
         "Rhino/Grasshooper入门与提高.md",
         "Rhino/ATLV-Grasshopper-Python-学习笔记.md",
         { "Rhino Python Primer 101 第8章" = [
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章1节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章2节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章3节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章4节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章5节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章6节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章7节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章8节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章9节.md",
-            "Rhino/Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第9章9节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章1节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章2节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章3节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章4节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章5节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章6节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章7节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章8节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第8章9节.md",
+            "Rhino/RPP101C8/Rhino-Python-Primer-101-第9章9节.md",
         ] },
     ] },
 
@@ -405,6 +405,7 @@ Life = "life"
 
 # Plugins
 [project.plugins.blog]
+post_url_format = "{slug}"
 # post_date_format = "full"
 # draft = true
 # post_readtime = true
@@ -429,7 +430,9 @@ line_spans = "__span"
 pygments_lang_class = true
 [project.markdown_extensions.pymdownx.inlinehilite]
 [project.markdown_extensions.pymdownx.snippets]
-
+check_paths = true
+# [project.markdown_extensions]
+# pymdownx.snippets = {}
 # Lists
 [project.markdown_extensions.def_list]
 [project.markdown_extensions.pymdownx.tasklist]

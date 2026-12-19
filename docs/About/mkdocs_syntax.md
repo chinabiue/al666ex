@@ -59,7 +59,7 @@ tags:
 或许你也有你的理想女孩。例如喜欢足颈细弱的女孩，毕竟眼睛大的女孩，十指绝对好看的女孩，或不明所以地迷上慢慢花时间进食的女孩。我当然有自己的偏爱。在饭店时就曾看邻桌一个女孩的鼻形看得发呆。
 
 | Atrribute            |                  Rank                  |
-| -------------------- | :------------------------------------: |
+|----------------------|:--------------------------------------:|
 | Weak foot and neck   |            :material-check:            |
 | Big eyes             |          :material-check-all:          |
 | Good-looking fingers |    :fontawesome-regular-thumbs-up:     |
@@ -172,7 +172,7 @@ sequenceDiagram
 
 我是在花店门前和她擦肩而过的，那暖暖的小小的气块儿触到我的肌肤。柏油路面洒了水，周围荡漾着玫瑰花香。连向她打声招呼我都未能做到。她身穿白毛衣，右手拿一个尚未贴邮票的四方信封。她给谁写了封信。那般睡眼惺忪，说不定整整写了一个晚上。那四方信封里有可能装有她的全部秘密。
 
-![Image title](../../assets/img/arcade_fire.jpg){ align=left width=350}
+![Image title](../assets/img/arcade_fire.jpg){ align=left width=350}
 走几步回头时，她的身影早已消失在人群中。
 
 <hr/><br>

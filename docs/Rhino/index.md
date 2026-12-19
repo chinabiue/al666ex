@@ -19,7 +19,7 @@ tags:
 
 * [Rhino Python Primer 101](https://developer.rhino3d.com/guides/rhinopython/primer-101/)
   
-* [Rhino Python Primer 101-第8章 中文兴趣版](Rhino Python Primer 101 第8章/Rhino-Python-Primer-101-第8章1节.md)
+* [Rhino Python Primer 101-第8章 中文兴趣版](RPP101C8/Rhino-Python-Primer-101-第8章1节.md)
 
 !!! info "**About Rhino**"
 

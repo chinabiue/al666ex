@@ -7,6 +7,7 @@ tags:
 date:
   created: 2021-12-13
   updated: 2026-12-13
+slug: git-for-windows-initial-use
 ---
 
 --steps--

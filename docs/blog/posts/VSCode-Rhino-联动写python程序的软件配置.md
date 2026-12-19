@@ -7,6 +7,7 @@ tags:
 date:
   created: 2021-12-13
   updated: 2026-12-13
+slug: vscode-rhino-link
 ---
 需要以下两个操作，就能在vscode上写rhinopython：
 
@@ -38,7 +39,7 @@ RhinoPython是一个VSCode插件，可以在VSCode编辑器内写Rhino python程
 从v0.1.7开始, 它同时支持Rhino 5 和Rhino 6.（本次安装使用的是7.1）
 
 ⭐ 如果喜欢用Visual Studio, 试一试[RhinoPythonForVS](https://github.com/ccc159/RhinoPythonForVS)， 那玩意更快更智能!
-
+<!-- more -->
 ### 功能
 和原装Rhino python编辑器一样。只是更高效、简单和快速。
 
